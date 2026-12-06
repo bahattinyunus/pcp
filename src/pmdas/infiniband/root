@@ -1,7 +1,0 @@
-/*
- * fake "root" for validating the local PMNS subtree
- */
-
-root { infiniband }
-
-#include "pmns"

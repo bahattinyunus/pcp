@@ -29,3 +29,7 @@ monitoring of distributed processing.
 See the [INSTALL](INSTALL.md) file for build, installation and configuration steps.
 For more information and details on how to contribute to the PCP project
 visit [pcp.io](https://pcp.io/community.html)
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

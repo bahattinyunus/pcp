@@ -1,6 +1,0 @@
-QA output created by 1182
-pmGetProgname()="pcp"
-pmGetProgname()="progname"
-pmSetProgname(foo): pmGetProgname()="foo"
-pmSetProgname(bar): pmGetProgname()="bar"
-pmSetProgname(NULL): pmGetProgname()="pcp"
