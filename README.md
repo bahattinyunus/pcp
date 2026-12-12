@@ -30,10 +30,12 @@ See the [INSTALL](INSTALL.md) file for build, installation and configuration ste
 For more information and details on how to contribute to the PCP project
 visit [pcp.io](https://pcp.io/community.html)
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
